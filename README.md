@@ -23,6 +23,7 @@ A hnuaia mi-ah hian i phone mil tur hmet la, download rawh:
 - 📱 **[Download for Older Phones (armeabi-v7a)](https://github.com/camovies/camovies/releases/latest/download/app-armeabi-v7a-release.apk)**
 
 ### ✨ Thil Thar Awmte
+- Movie leh episode en dawnah (leh en lai pawhin) server thlan theihna dah a ni.
 - Bug hriat theih chin siam ṭhat a ni.
 
 ### 💬 Support Group
@@ -51,6 +52,7 @@ Click the one that matches your device below and download it:
 - 📱 **[Download for Older 32-bit Phones (armeabi-v7a)](https://github.com/camovies/camovies/releases/latest/download/app-armeabi-v7a-release.apk)**
 
 ### ✨ What's New
+- Added server selection when watching movies and episodes (with live server switching during playback).
 - Fixed known bugs.
 
 ### 💬 Support Group
